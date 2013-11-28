@@ -13,4 +13,4 @@ Charts are rendered using HTML5/SVG technology to provide cross-browser compatib
 
 ### Chart Manipulations
 
-1. [https://github.com/madpixelslabs/visualizer/wiki/How-can-I-create-a-chart%3F](https://github.com/madpixelslabs/visualizer/wiki/How-can-I-create-a-chart%3F)
+1. [How can I create a chart?](https://github.com/madpixelslabs/visualizer/wiki/How-can-I-create-a-chart%3F)
