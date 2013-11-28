@@ -10,3 +10,7 @@ Make the charts your own. Configure an extensive set of options to perfectly mat
 
 ### HTML5/SVG
 Charts are rendered using HTML5/SVG technology to provide cross-browser compatibility (including VML for older IE versions) and cross platform portability to iPhones, iPads and Android. Your users will never have to mess with extra plugins or any software. If they have a web browser, they can see your charts.
+
+### Chart Manipulations
+
+1. [https://github.com/madpixelslabs/visualizer/wiki/How-can-I-create-a-chart%3F](https://github.com/madpixelslabs/visualizer/wiki/How-can-I-create-a-chart%3F)
