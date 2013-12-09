@@ -63,7 +63,7 @@ $data = array(
 
 ### Custom filters
 
-In each shortcode what is used by Visualizer plugin, you can define custom filter for chart series and data. You can do it easily by adding two attributes: series and data for custom series filter and custom data filter accordingly. For instance:
+In each shortcode what is used by Visualizer plugin, you can define custom filter for chart **series** and **data**. You can do it easily by adding two attributes: series and data for custom series filter and custom data filter accordingly. For instance:
 
 **[visualizer id="16" series="mycustom_series_filter" data="mycustom_data_filter"]**
 
