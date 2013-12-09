@@ -3,7 +3,7 @@ A chart can be created from two places: the post editor and the charts library. 
 ### Step 1
 From the post editor click on the _"Add Media"_ button.
 
-![How to create a chart - step 1](http://visualizer.madpixels.net/wp-content/uploads/sites/3/2013/07/create-chart-screen-11.png)
+![How to create a chart - step 1](http://plugins.svn.wordpress.org/visualizer/assets/images/create-chart-screen-1.png)
 
 ### Step 2
 Click on _"Visualizations"_ from the left menu.
