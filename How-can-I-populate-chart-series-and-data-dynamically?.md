@@ -1,12 +1,12 @@
 From version 1.1.0 Visualizer plugin allows users to write their own hooks for chart series and data filters. There are two types of filters which you can use: global filter and custom filter. The global filter is applied for each chart, each time when chart is prepared to be rendered. In opposite to global filter, the custom filter is applied only for specific chart and only before rendering chart at front end.
 
-If you want to create a hook for the global filter, you should use visualizer-get-chart-series and visualizer-get-chart-data filters for series and data accordingly. Each hook, for these filters, receives three arguments: data or series array, chart ID and chart type variable.
+If you want to create a hook for the global filter, you should use **visualizer-get-chart-series** and **visualizer-get-chart-data** filters for series and data accordingly. Each hook, for these filters, receives three arguments: data or series array, chart ID and chart type variable.
 
 ### Series global filter
 
 To create a hook for global series filter you need to write following function:
 
-```
+```PHP
 add_filter( 'visualizer-get-chart-series', 'myplugin_filter_charts_series', 10, 3 );
 function myplugin_filter_charts_series( $series, $chart_id, $type ) {
     // do your stuff here
@@ -16,7 +16,7 @@ function myplugin_filter_charts_series( $series, $chart_id, $type ) {
 
 The $series array contains actual series of the chart and has following structure:
 
-```
+```PHP
 $series = array(
     // the first series
     array(
@@ -35,7 +35,7 @@ $series = array(
 
 To create a hook for global data filter you need to write following function:
 
-```
+```PHP
 add_filter( 'visualizer-get-chart-data', 'myplugin_filter_charts_data', 10, 3 );
 function myplugin_filter_charts_series( $data, $chart_id, $type ) {
     // do your stuff here
@@ -45,7 +45,7 @@ function myplugin_filter_charts_series( $data, $chart_id, $type ) {
 
 The $data array contains actual data of the chart and has following structure:
 
-```
+```PHP
 $data = array(
     // the first row of data
     array(
@@ -69,7 +69,7 @@ In each shortcode what is used by Visualizer plugin, you can define custom filte
 
 So these custom filters will be applied only for this chart and only before rendering it at front end. Finally you can create following hooks:
 
-```
+```PHP
 add_filter( 'mycustom_series_filter', 'myplugin_filter_chart_series', 10, 3 );
 function myplugin_filter_chart_series( $series, $chart_id, $type ) {
     // do your stuff here
