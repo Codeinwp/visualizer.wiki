@@ -21,7 +21,7 @@ Select the chart type that best suits your data visualization needs and click on
 ### Step 5
 To setup your chart data you need to upload it as a CSV file. Expand the _"Upload CSV file"_ sidebar menu and click on the _"From computer"_ button. Then select your CSV data file from your computer. After you have selected the file, it will be automatically uploaded and a chart preview with the data will be available.
 
-> Read how can I populate data from Google Spreadsheet document.
+> ]Read how can I populate data from Google Spreadsheet document.](https://github.com/madpixelslabs/visualizer/wiki/How-can-I-populate-data-from-Google-Spreadsheet%3F)
 
 The CSV file must use commas as column delimiters and be enclosed with double quotes. The first line of the file should contain the series titles. The second line of the file must contain the type of series’ data. You may use one of six data types: string, number, boolean, date, datetime and timeofday. The other lines need to contain data values according to the data type chosen.
 
