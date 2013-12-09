@@ -3,17 +3,17 @@ A chart can be created from two places: the post editor and the charts library. 
 ### Step 1
 From the post editor click on the _"Add Media"_ button.
 
-![How to create a chart - step 1](http://plugins.svn.wordpress.org/visualizer/assets/images/create-chart-screen-1.png)
+![How to create a chart - step 1](https://raw.github.com/madpixelslabs/madassets/master/visualizer/images/create-chart-screen-1.png)
 
 ### Step 2
 Click on _"Visualizations"_ from the left menu.
 
-![How to create a chart - step 2](http://plugins.svn.wordpress.org/visualizer/assets/images/create-chart-screen-2.png)
+![How to create a chart - step 2](https://raw.github.com/madpixelslabs/madassets/master/visualizer/images/create-chart-screen-2.png)
 
 ### Step 3
 After you click on "Visualizations" and the media library appears, click on _"Create New"_ link.
 
-![How to create a chart - step 3](http://plugins.svn.wordpress.org/visualizer/assets/images/create-chart-screen-3.png)
+![How to create a chart - step 3](https://raw.github.com/madpixelslabs/madassets/master/visualizer/images/create-chart-screen-3.png)
 
 ### Step 4
 Select the chart type that best suits your data visualization needs and click on the _"Next"_ button located near the bottom right corner of the popup.
