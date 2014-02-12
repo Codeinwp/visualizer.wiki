@@ -77,7 +77,7 @@ function myplugin_filter_chart_series( $series, $chart_id, $type ) {
 }
 
 add_filter( 'mycustom_data_filter', 'myplugin_filter_chart_data', 10, 3 );
-function myplugin_filter_chart_series( $data, $chart_id, $type ) {
+function myplugin_filter_chart_data( $data, $chart_id, $type ) {
     // do your stuff here
     return $data;
 }
