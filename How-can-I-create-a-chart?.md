@@ -3,17 +3,17 @@ A chart can be created from two places: the post editor and the charts library. 
 ### Step 1
 From the post editor click on the _"Add Media"_ button.
 
-![How to create a chart - step 1](https://raw.github.com/madpixelslabs/madassets/master/visualizer/images/create-chart-screen-1.png)
+![How to create a chart - step 1](https://cloud.githubusercontent.com/assets/13623770/9111114/492cc992-3c4c-11e5-9dfc-1a2c0eedd727.jpg)
 
 ### Step 2
 Click on _"Visualizations"_ from the left menu.
 
-![How to create a chart - step 2](https://raw.github.com/madpixelslabs/madassets/master/visualizer/images/create-chart-screen-2.png)
+![How to create a chart - step 2](https://cloud.githubusercontent.com/assets/13623770/9111122/5b397e96-3c4c-11e5-8f5f-766530d88680.jpg)
 
 ### Step 3
 After you click on "Visualizations" and the media library appears, click on _"Create New"_ link.
 
-![How to create a chart - step 3](https://raw.github.com/madpixelslabs/madassets/master/visualizer/images/create-chart-screen-3.png)
+![How to create a chart - step 3](https://cloud.githubusercontent.com/assets/13623770/9111130/6ad68dc6-3c4c-11e5-819c-47f2fdc7cc96.jpg)
 
 ### Step 4
 Select the chart type that best suits your data visualization needs and click on the _"Next"_ button located near the bottom right corner of the popup.
@@ -23,7 +23,7 @@ To setup your chart data you need to upload it as a CSV file. Expand the _"Uploa
 
 > [Read how can I populate data from Google Spreadsheet document.](https://github.com/madpixelslabs/visualizer/wiki/How-can-I-populate-data-from-Google-Spreadsheet%3F)
 
-The CSV file must use commas as column delimiters and be enclosed with double quotes. The first line of the file should contain the series titles. The second line of the file must contain the type of series’ data. You may use one of six data types: string, number, boolean, date, datetime and timeofday. The other lines need to contain data values according to the data type chosen.
+The CSV file must use commas as column delimiters and be enclosed with double quotes. The first line of the file should contain the series titles. The second line of the file must contain the type of series’ data. You may use one of six data types: string, number, boolean, date, time date, and time of day. The other lines need to contain data values according to the data type chosen.
 
 After you setup the data, click on the _"Next"_ button located at the bottom right corner of the popup.
 
