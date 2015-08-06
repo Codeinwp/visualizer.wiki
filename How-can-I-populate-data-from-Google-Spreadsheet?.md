@@ -1,7 +1,7 @@
 ### Step 1
 Go to your Google Drive and create a new spreadsheet document.
 
-![ ]https://cloud.githubusercontent.com/assets/13623770/9111319/7d43f802-3c4e-11e5-814f-fb87a6b53b14.jpg()
+![ ](https://cloud.githubusercontent.com/assets/13623770/9111319/7d43f802-3c4e-11e5-814f-fb87a6b53b14.jpg)
 
 ### Step 2
 The first line of the spreadsheet should contain the series titles. The second line of the spreadsheet must contain the type of series’ data. You may use one of six data types: string, number, boolean, date, time date, and time of day. The other lines need to contain data values according to the data type chosen.
