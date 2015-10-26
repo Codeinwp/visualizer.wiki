@@ -63,7 +63,7 @@ $data = array(
 
 ### Settings global filter
 
-To create a hook for global data filter you need to write following function:
+To create a hook for global settings filter you need to write following function:
 
 ```PHP
 add_filter( 'visualizer-get-chart-settings', 'myplugin_filter_charts_data', 10, 3 );
