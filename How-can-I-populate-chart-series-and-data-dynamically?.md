@@ -61,11 +61,23 @@ $data = array(
 );
 ```
 
+### Settings global filter
+
+To create a hook for global data filter you need to write following function:
+
+```PHP
+add_filter( 'visualizer-get-chart-settings', 'myplugin_filter_charts_data', 10, 3 );
+function myplugin_filter_charts_series( $data, $chart_id, $type ) {
+    // do your stuff here
+    return $data;
+}
+```
+ 
 ### Custom filters
 
 In each shortcode what is used by Visualizer plugin, you can define custom filter for chart **series** and **data**. You can do it easily by adding two attributes: series and data for custom series filter and custom data filter accordingly. For instance:
 
-**[visualizer id="16" series="mycustom_series_filter" data="mycustom_data_filter"]**
+**[visualizer id="16" series="mycustom_series_filter" data="mycustom_data_filter" settings="mycustom_filter_settings"]**
 
 So these custom filters will be applied only for this chart and only before rendering it at front end. Finally you can create following hooks:
 
@@ -78,6 +90,12 @@ function myplugin_filter_chart_series( $series, $chart_id, $type ) {
 
 add_filter( 'mycustom_data_filter', 'myplugin_filter_chart_data', 10, 3 );
 function myplugin_filter_chart_data( $data, $chart_id, $type ) {
+    // do your stuff here
+    return $data;
+}
+
+add_filter( 'mycustom_filter_settings', 'myplugin_filter_chart_settings', 10, 3 );
+function myplugin_filter_chart_settings( $data, $chart_id, $type ) {
     // do your stuff here
     return $data;
 }
